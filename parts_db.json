@@ -1,0 +1,48 @@
+{
+  "engine_misfire": [
+    {
+      "oem": "09482M0062",
+      "part": "Spark Plug",
+      "reason": "Misfire detected",
+      "mrp": 450,
+      "compatible": {
+        "brand": ["Maruti Suzuki", "Toyota"],
+        "model": ["Swift", "Innova"],
+        "engine": ["1.2L K12", "2.5 Diesel"],
+        "yearMin": 2015,
+        "yearMax": 2021
+      }
+    }
+  ],
+  "poor_mileage": [
+    {
+      "oem": "28113M76M00",
+      "part": "Air Filter",
+      "reason": "Restricted airflow",
+      "mrp": 520,
+      "compatible": {
+        "brand": ["Maruti Suzuki", "Hyundai", "Toyota"],
+        "model": ["Swift", "Creta", "Innova"],
+        "engine": ["1.2L K12", "1.5 Petrol", "2.5 Diesel"],
+        "yearMin": 2014,
+        "yearMax": 2022
+      }
+    }
+  ],
+  "hard_start": [
+    {
+      "oem": "09482M0062",
+      "part": "Spark Plug",
+      "reason": "Starting issues",
+      "mrp": 450,
+      "compatible": {
+        "brand": ["Hyundai", "Maruti Suzuki"],
+        "model": ["Creta", "Swift"],
+        "engine": ["1.5 Petrol", "1.2L K12"],
+        "yearMin": 2016,
+        "yearMax": 2021
+      }
+    }
+  ]
+}
+

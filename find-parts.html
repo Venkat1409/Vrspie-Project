@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Parts - AutoParts Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-brand">🚗 AutoParts Hub</div>
+    <div class="nav-links">
+      <a href="index.html">🏠 Home</a>
+      <a href="find-parts.html" style="background: rgba(255,255,255,0.3);">🔍 Find Parts</a>
+      <a href="garage.html">🚙 My Garage</a>
+      <a href="articles.html">📚 Learn</a>
+      <a href="tuning.html">⚙️ Tuning</a>
+      <a href="brands.html">🏢 Brands</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="card">
+  <h1>🔧 Find the Right Parts Fast</h1>
+  <p style="font-size: 1.1em; color: #666; margin-bottom: 25px;">
+    Enter your vehicle details or VIN number to find compatible OEM parts instantly.
+  </p>
+  
+  <div class="search-section">
+    <h3>Option 1: Search by VIN</h3>
+    
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 15px;">
+      <div>
+        <label style="display: block; font-weight: 600; margin-bottom: 8px; color: #333;">🆔 VIN/RC Number</label>
+        <input type="text" id="vinInput" placeholder="e.g., MARUTI1234567890">
+      </div>
+      <div style="display: flex; flex-direction: column; justify-content: flex-end;">
+        <button class="btn-primary" onclick="identifyVehicle()">🔍 Search by VIN</button>
+      </div>
+    </div>
+
+    <div style="text-align: center; padding: 20px 0; color: #999; font-weight: 600;">OR</div>
+  </div>
+</div>
+
+<!-- Vehicle Details Form Section -->
+<div class="card">
+  <h2>Option 2: Select Your Vehicle Details</h2>
+  <p style="color: #666; margin-bottom: 20px;">
+    Choose your car brand, model, year, and engine type
+  </p>
+  
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+    <!-- Car Brand -->
+    <div>
+      <label style="display: block; font-weight: 600; margin-bottom: 10px; color: #333;">
+        🏭 Car Brand <span style="color: #f44336;">*</span>
+      </label>
+      <select id="brandSelect" style="width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 6px; font-size: 1em; background: white; cursor: pointer;">
+        <option value="">Loading car brands...</option>
+      </select>
+    </div>
+
+    <!-- Model -->
+    <div>
+      <label style="display: block; font-weight: 600; margin-bottom: 10px; color: #333;">
+        🚗 Model <span style="color: #f44336;">*</span>
+      </label>
+      <select id="modelSelect" style="width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 6px; font-size: 1em; background: white; cursor: pointer;">
+        <option value="">Select brand first...</option>
+      </select>
+    </div>
+
+    <!-- Year -->
+    <div>
+      <label style="display: block; font-weight: 600; margin-bottom: 10px; color: #333;">
+        📅 Year <span style="color: #f44336;">*</span>
+      </label>
+      <select id="yearSelect" style="width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 6px; font-size: 1em; background: white; cursor: pointer;">
+        <option value="">Select model first...</option>
+      </select>
+    </div>
+
+    <!-- Engine Type -->
+    <div>
+      <label style="display: block; font-weight: 600; margin-bottom: 10px; color: #333;">
+        ⚙️ Engine Type <span style="color: #f44336;">*</span>
+      </label>
+      <select id="engineSelect" style="width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 6px; font-size: 1em; background: white; cursor: pointer;">
+        <option value="">Select year first...</option>
+      </select>
+    </div>
+  </div>
+
+  <div style="background: #e3f2fd; border-left: 4px solid #2196f3; padding: 12px; border-radius: 4px; margin: 20px 0; font-size: 0.9em; color: #1565c0;">
+    ℹ️ Database includes 500+ vehicles. All Indian car brands and models covered.
+  </div>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 20px;">
+    <button class="btn-secondary" onclick="addToGarage()" style="padding: 12px; font-weight: 600;">💾 Save to My Garage</button>
+    <button class="btn-primary" onclick="identifyVehicle(true)" style="padding: 12px; font-weight: 600;">🔍 Find Parts</button>
+  </div>
+</div>
+
+<!-- Available Vehicles Reference Section -->
+<div class="card" style="background: linear-gradient(135deg, #f0f4ff 0%, #e8f0ff 100%); border-left: 5px solid #667eea;">
+  <h2 style="margin-bottom: 25px;">📋 Available Vehicles in Our Database</h2>
+  
+  <div id="vehiclesReference" style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+    <!-- Will be populated by JavaScript -->
+  </div>
+</div>
+
+<!-- Vehicle Info Display -->
+<div id="vehicleInfo" class="card" style="display: none; border-top: 4px solid #667eea;">
+  <!-- Populated by JavaScript -->
+</div>
+
+<!-- Parts Section -->
+<div id="partsSection" class="card" style="display: none;">
+  <h2>🔧 Compatible Parts for Your Vehicle</h2>
+  
+  <div class="form-grid" style="margin-bottom: 20px;">
+    <div>
+      <label style="display: block; font-weight: 600; margin-bottom: 8px; color: #333;">Problem/Symptom</label>
+      <select id="symptomSelect" disabled onchange="loadParts()">
+        <option>Select a symptom...</option>
+      </select>
+    </div>
+    <div>
+      <label style="display: block; font-weight: 600; margin-bottom: 8px; color: #333;">Category Filter</label>
+      <select id="categorySelect" onchange="loadParts()">
+        <option value="">All Categories</option>
+        <option value="engine">🔧 Engine & Fuel</option>
+        <option value="filters">🔩 Filters</option>
+        <option value="suspension">⚡ Suspension</option>
+        <option value="electrical">💡 Electrical</option>
+        <option value="cooling">❄️ Cooling System</option>
+        <option value="brakes">🛑 Brakes</option>
+        <option value="accessories">🎁 Accessories</option>
+      </select>
+    </div>
+  </div>
+  
+  <div class="trust-badge">
+    ✅ 100% Genuine Parts | 📦 Free Delivery >₹500 | 🔄 10-Day Money-Back Guarantee
+  </div>
+  
+  <table>
+    <thead>
+      <tr>
+        <th>OEM Part No</th>
+        <th>Part Name</th>
+        <th>Why Needed</th>
+        <th style="text-align: center;">Price</th>
+        <th style="text-align: center;">Match %</th>
+      </tr>
+    </thead>
+    <tbody id="partsTable">
+      <tr><td colspan="5" style="text-align: center; padding: 30px; color: #999;">Select a symptom above to see compatible parts</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- Admin Retrain Section -->
+<div class="card" style="background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); border-left: 4px solid #ff9800;">
+  <h3>⚙️ Retrain ML Model (Admin Only)</h3>
+  <p style="color: #666; margin-bottom: 15px;">Advanced ML tuning for better part recommendations</p>
+  
+  <div class="form-grid">
+    <input type="password" id="retrainToken" placeholder="Admin token">
+    <input type="number" id="treesInput" placeholder="Trees" value="10" min="1">
+  </div>
+  
+  <button class="btn-primary" onclick="retrainModel()" style="background: #ff9800;">Start Retraining</button>
+  
+  <div id="retrainProgressBar" style="display: none; margin-top: 20px;">
+    <div>
+      <div id="progressFill"></div>
+    </div>
+    <p id="progressText"></p>
+  </div>
+  
+  <div id="retrainMetrics" style="display: none; margin-top: 15px; padding: 15px; background: white; border-radius: 8px; border-left: 4px solid #4caf50;"></div>
+</div>
+
+<!-- Load Application Scripts -->
+<script src="app.js"></script>
+
+<!-- Initialize Application -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  console.log('📍 Page loaded - Starting initialization...');
+  
+  // Verify app.js loaded
+  if (typeof loadBrandModelData !== 'function') {
+    console.error('❌ ERROR: app.js did not load!');
+    return;
+  }
+  
+  console.log('✅ app.js loaded');
+  console.log('📍 Loading brand data from API...');
+  
+  // Initialize all components
+  loadBrandModelData();
+  loadMetrics();
+  displayGarage();
+  displayVehiclesReference();
+  
+  console.log('✅ Initialization complete!');
+});
+</script>
+
+</body>
+</html>

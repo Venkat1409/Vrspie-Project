@@ -1,0 +1,3516 @@
+{
+  "MA3EJKD1S00123456": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2018,
+    "engine": "1.2L K12",
+    "generation": "2nd Gen Facelift"
+  },
+  "TN09AB1234": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2020,
+    "engine": "1.5 Petrol",
+    "generation": "1st Gen Facelift"
+  },
+  "XZYI6OIMQ1DR8W5EV": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2023,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "46YBFMWTJGG4NEHM3": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2020,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "GRFJ34J4Y00F3HWG2": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2022,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "1UTYKRIGQQL9WFN93": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2022,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "RQ3SGL7O0J2K8S6AP": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2020,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "1T0MSW0DXA0VT80J4": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2021,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "T1VK4DAON3V5QHZM9": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2019,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "66O89NBO5OTBHOZOL": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2013,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "JJ9NA8L6ABNKCOHGK": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2010,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "JD06S4N2M5HI3HYTF": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2022,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "ZXR6N7MAZAOPCBW17": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2023,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "PCULDQOHKZWO1HW2Q": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2020,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "QVKL3ZJ4JXX3IQS3Z": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2019,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "GMMIBZ6A8JE5GUY2H": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2015,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "VAPK3H11YKPVRG7MP": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2018,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "VLJZWF72XXVXTK83B": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2017,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "4VYCL88RMXLDCQTW7": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2012,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "XIFXHPK9KV9MQA37U": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2017,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "WLMXYVW73O7DC6ID8": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2021,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "FHEVG9YTZQ027OB9P": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2020,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "KG2DTXFL1O1K02HR8": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2018,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "GB6KR9AQN5O0JDMFO": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2021,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "AKHHV8I0XF8FAZPZD": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2015,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "SI3MZSJ0QAMOLERO2": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2017,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "6U5DQ2B6I0VXFM0M5": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2021,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "NVVZ5FG25R4GGKN8U": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2013,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "8GJLIJ9XWWFMHDK4R": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2014,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "59GLVE2KVNRAI6LNA": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2020,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "FKGFAHHIPD3Q9K56K": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2015,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "PW03W3N0A2ZNAOPEP": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2012,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "0RER19IF0A3ZGJL4I": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2016,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "Y3X8W2T36B1YJZGWM": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2014,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "QVEW6GFHWJEN7REA7": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2011,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "15IEZ8RVDZ9GYWM9P": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2014,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "03G32HRYROW09WFCK": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2011,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "KMQMZNDCEZNX9T14W": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2016,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "YUB6M31OQILMRAFFX": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2010,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "70NDLWX7SA7SR0RPY": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2020,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "MBDQNC5PHYH8V7CAB": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2015,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "V8FOQTD3M05L5V6BM": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2015,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "424KDR3UEKADZ54CN": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2021,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "36ECWW9TB8WI5L5TF": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2016,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "04SREVLL0P7DRZJT5": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2011,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "LF67V2RM1CUKKM824": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2019,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "MIAO7R1CQSUMA9G17": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2018,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "VRWTB83B3APZETNMJ": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2021,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "QC4B70L8PZVKPSYQF": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2014,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "W4GGIBYI4GLERE89W": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2021,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "HIA5Z54MABIP3JGIQ": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2019,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "PXK1YK58DIVTS4CGD": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2010,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "UND76TDLFE1HC7BE3": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2012,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "0G46APYAV1MUL7AHK": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2019,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "5VB68PT09Y986ZFQG": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2023,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "HNM7HYVMQDV6FJ5RZ": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2012,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "L1QQ9STCMV2XIHDRI": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2012,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "7AKSG1CSV8MMK62JT": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2012,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "V9F3SG97U2U1ET95X": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2020,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "J2O3NU51J69S05NUT": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2022,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "ZQPA4O2W7XQY84PVP": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2019,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "RJW0B475MUNHR2TEK": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2013,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "GU4OTWJZG0DYB14D6": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2018,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "C341FY6IF2F2MJHE7": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2017,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "7L9J9Z3KFCUWXOP62": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2010,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "JDE5JJM6OIAY9U6P8": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2013,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "PBW85BV6SJ3IKHEX3": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2020,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "PXGIWHY1T7FKVVW8X": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2023,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "57LRMDI76C22V7GXM": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2017,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "F8I3ZWQJSYA0PJ87V": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2022,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "SOLMZDWA7SCLYNF7E": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2016,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "WCEXVDX4IMKW0KKV5": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2010,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "NLK3FLFU7MNF4XZQJ": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2020,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "VZ1Q8VQYNE98UCL6F": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2010,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "9LOHW9H3IBIHYJ23A": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2022,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "9BTLXQZ9B9W4UG920": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2015,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "841UKX91J3DNEKP6Q": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2015,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "NK3TYS49K1IM9TG0Z": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2012,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "BLPOERF9GUV8D76JY": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2022,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "5YSDG5FY389NLFNB9": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2015,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "81YW3IWX0JQ0936BE": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2021,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "J1KPYLDKCWFMSAYVN": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2019,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "62ENT20014NRR9FBQ": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2022,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "D0TK9VPIF6ET3V0T5": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2015,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "ZXUX9NCXNB0U90111": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2021,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "6SKC0N72IYN8082SV": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2011,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "B92HF5WCGGE3ETSVI": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2012,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "R0OM66MBHQ38B79W1": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2010,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "83D8FXWGO4Y1RN8OW": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2010,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "1NTWIDCHPBV609TAL": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2023,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "QIL0GYT72KHZ74E31": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2022,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "JH0LSR3LBMN8Q8VJE": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2011,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "WWR1SS4UTB9QCA2OZ": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2020,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "WDK8UNRKDA4TM2WFO": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2023,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "D4K3GTP1KFE3GMWBM": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2011,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "72KNTJDU700EIGPLZ": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2021,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "4GWVF5A5DKQRDFEDJ": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2016,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "5N5JK9CXNZX8UNJBT": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2021,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "2GQ8CVZPDIY1NXNVW": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2011,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "QUXVM90JNM63UHI7I": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2017,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "UGAGOWMNNON5WGDXY": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2022,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "9E76VXTVXY1ZWQQAK": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2019,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "4104AO3SRT240N7KJ": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2019,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "KD2S0T5HSJT2L28I9": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2018,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "C4FDTCPRJBYO1G2TB": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2022,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "FW438VJ5Z5MDM11C9": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2019,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "8TY50F7XJQKYNR05P": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2018,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "0LLHYBFO2GFTIGU7S": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2017,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "RANMUSQZT0MOC29FZ": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2016,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "PS8F4KLSIWS28DVWZ": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2012,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "ZU0FTQQZB7UA6T7CY": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2018,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "WCXDVMLOCQBI0ET5T": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2023,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "68MSM17QP0I42PLL7": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2013,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "EIN025BFS8NM9UD5P": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2013,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "99RZMYUKJZI35CJ0E": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2022,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "D5Y2BW0WYZHQMMST8": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2016,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "BP75W069RFYFPDM4I": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2011,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "N5AKXY29M3VEDTKH8": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2017,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "6VR8GQ2UIVDI4Z07U": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2011,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "E8PY7V2JC0GBKBXUW": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2020,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "LRDQBWCNYPWMPJLZU": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2018,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "N3CXLDCL8A0TLXM5K": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2017,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "6BP9DZBGMWQ166OZ2": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2020,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "V4W947LU9IQQQOD58": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2022,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "UI9C2BEE2KV9HXLYI": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2020,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "F8JOEQ3S3YM9515ME": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2018,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "7H85TFY514TR280VU": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2022,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "C3AMX2KAEFZMZ2A3J": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2020,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "UVS8132PEAE3U65DT": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2010,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "874F329OPPRWI0X17": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2019,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "A0OY8M4MHGHNTSH9Z": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2014,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "GNXER7I95UE0G9WKW": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2015,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "67Y5YHZXXOD9PT6I4": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2011,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "HQ8ERLOSH72U1U2ZW": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2016,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "MAGMVTQJ0TGADVTTT": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2011,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "YAZTTFMCMGFMFDJD8": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2016,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "B1FXCZCUAXPF9H5N8": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2011,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "AXH0OQRC3POA66U21": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2016,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "9ULN5BF7WSOAWR50U": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2015,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "GM7ZHZ1FVWXRGL3AM": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2023,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "FSDIJZKWR6FBIAIXF": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2017,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "HN9JNXIUU5NNS2A64": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2021,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "4PM9V9AFZVD2T30SV": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2013,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "G0TCD1LRJ6F9CS0SQ": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2020,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "X4X4ZQ13DQG3EV2YS": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2010,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "6USGAMBAWXK3IHX38": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2016,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "PU64XSILTV8LLPVWB": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2015,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "7JQMDPC6UUG84S643": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2020,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "USP6T2T2D4XQB035F": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2015,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "BVSSFA51AM0HG44YD": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2014,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "KL4IJAXTQ4IQ2JARQ": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2010,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "Y8FL9Z15IHNOCDLQZ": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2017,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "VASVE1RR188GAQCJC": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2021,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "TN1F47PC4TGZ7KG2P": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2018,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "B42D8VYQZ03K0VS7H": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2011,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "4NOJUW93NHFAOXSE1": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2016,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "0VV7IHDX8ZS8RRIG6": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2021,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "427RQHPU5Y1BHPECG": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2010,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "GIAZKMEZK2WFD78KC": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2020,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "WWQFOTO8UU6JM58XI": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2021,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "IJNGF7P8CY7QJDCMT": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2018,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "F32UYEJIWBLO60A09": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2022,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "IID330WYUYT5QO91B": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2012,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "5D7ZO9K4FYEY7DFMP": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2014,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "6VYW02B6KPMYN68VX": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2023,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "41S3ETGIO3H7K9HQG": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2023,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "2TC54SOOPFNG4K9SO": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2022,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "12DA3ZDERIOS3IQRI": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2016,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "20HTJBFC5MZ7RKBGY": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2022,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "Y01QTEVQDOXYG6II5": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2023,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "4CTY2741Y1721TWB8": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2012,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "34PP2MV80J33I4BME": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2010,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "URYO45SFBY30J7DEN": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2020,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "CFNABDLGLFS39D9L8": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2015,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "UJ58YKZ4BG0N1D7FU": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2021,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "JXJ754758SQMW2E9C": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2014,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "A21AI06660TR65013": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2016,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "4TCYRE3OWGR8UITJC": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2014,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "JE0YBX6QCP4Z1ARIK": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2012,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "KWLMWBQYCL7726Q0H": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2022,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "V704SILRYA5V9S9M2": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2012,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "AHWHFVJTFMJIYQ67K": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2017,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "TXQHBJ0KYDA5SG7MU": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2012,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "V81MHJ7MMMAX4YIBO": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2016,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "WTSZKVDU0H8K3BBBL": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2014,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "1LPQTBFTZYB6AVLCK": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2020,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "XQRH6FPQID34T0YB1": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2011,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "3P86K58CU8SSW8PUT": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2012,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "I58QNOVFB8BLDK1HM": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2018,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "L5RE2F227DJESYCJ6": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2014,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "GVM7P039Y4OAMNCQV": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2021,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "M5EVJPPAG7YLZZCVS": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2020,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "3LVMLI0A8ZDG9JJAO": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2010,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "Z7FAY99R3VH2PQ6YM": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2012,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "LI67AEJ4KJYJDWTM2": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2023,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "SQ4ZHYC6B4IWW0470": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2018,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "77ZH3E3VET7WAPORN": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2016,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "JD8BFDO2MJ9DUZ1YI": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2014,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "21PJHDSF5OBBCQ8WM": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2021,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "O6TNZK95TSLT109X3": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2010,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "2Z4V1MF4K1CMH5ZZ3": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2022,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "3VYACPT050OA44J47": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2021,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "QVEZ098LHP4FQ6EMI": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2022,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "8DZDKABFKTPYL30N4": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2022,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "9OS2793FY3R1MTRU6": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2013,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "Z4JZLXW50JRMGRDL6": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2013,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "0CLREURKGQ8WDMFFP": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2011,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "WYSFDI72OQJKKNCHF": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2022,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "XOKD1X6YCMAKQ2FBJ": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2021,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "AH78MAH8P5FIFKSQX": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2014,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "DXFIA78AFLJDN8XDM": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2020,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "UENUMZ9YFPLYVK6AZ": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2022,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "BHC9W4T6XSYGK0UOF": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2013,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "Q154WKGR1467B8Z3E": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2022,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "0OW40L7WH180FG7FX": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2019,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "G0M16IA60JT3L102N": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2023,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "FDWVEL9ELZCNVBBIZ": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2011,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "71E2WCH1IAJW0VUJJ": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2014,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "OJCGA94VX82900JBL": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2017,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "4I8GRYYEKZV6Y4BA2": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2012,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "EQYY5JU4DX81GHJPN": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2015,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "CWGN53MD48TCV71ME": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2018,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "MI77WJ7IG0OCW7YAC": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2022,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "GIJSJDK1FXKO8XGTY": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2019,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "MUKP529K03U3HQ3BP": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2020,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "119V551MXSR6TVTNZ": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2011,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "7GNGJROKTS8QDJRRN": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2014,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "SRH18PTYRFO9UF21I": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2010,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "N9ZIF421CO8YUPRI2": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2023,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "A10A4CVS39EX17RPW": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2015,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "3L9RXLRZAOAZ2BSB6": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2010,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "BL8YYEI4PULNTUZAB": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2010,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "RHG2J3RK3WQSDEI46": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2018,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "MPN966HOOOMIET5FV": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2010,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "8FHFDYBTZD5ACM7IY": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2015,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "95LP7PRFYRUSOB996": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2011,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "RSWTUH8JVVPB3R5LI": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2022,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "6OHGEUZFSJIA5NXPC": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2023,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "X12BSF0RVZKNJQF4J": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2019,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "L17NXNOBIBKVTDHEG": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2017,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "9JF2MVPP6VN3FOX2K": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2015,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "Q6FRW8RBMJRT9HB7K": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2023,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "JQ5KCB6E4FUX09XSP": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2020,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "HOG77RZXQBWE7HY7C": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2015,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "EHWSM1HET407ATZRF": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2018,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "R8TSW2A6LY0JHBI0J": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2013,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "LCJNWCZBIEMZRSNL4": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2013,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "D7Y0JGCGECAULO5UA": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2011,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "PGO2X17288Y2VRNCX": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2021,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "KLBL23N93CKCXRAKO": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2015,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "CZWMEUFWZMG197HBX": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2018,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "CP0AFPMGC9LFOONI7": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2022,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "0L9PW9G6IOSWONBGM": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2019,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "KXH8CZ2KN620OXQEP": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2012,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "1WFO5Y82UH4PHZ9DY": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2011,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "F9IEBZ1X79IGVR94N": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2022,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "YF2KZZGFO96588UQ3": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2011,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "Q8VOQ6ECPE5FT0O2A": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2013,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "LTHABOHA4CN68M3PY": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2016,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "T4NAHQE57A06ULKTH": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2013,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "54Y3Z0LWHCRWLB257": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2021,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "2KQYY9TT2LGAIGJMH": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2022,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "02I90D18WLVATF6G5": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2015,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "K8TW93PKJ2J7K5NP0": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2017,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "H6C4SQPO2RD56L26Z": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2018,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "WKG9G1XRCBWBXBEQE": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2014,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "74LPCJM0QFL1IAD63": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2015,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "Z4JBBYGJGXGXRPHOY": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2022,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "8NK95C6VUJ7EHX4XP": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2021,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "S56RKQDMHT34CLN99": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2014,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "8MVUMHZVU88WM0PBS": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2021,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "YBLPN4LIKIK6RKQOF": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2020,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "UIV5Q2QOSWJO9NJOT": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2016,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "U7VLHTXXVB75NJ0NE": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2014,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "O16PA2JFQ09H68W55": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2023,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "DXCCZRA69YLTXDYDQ": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2013,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "KJIWQQ3ISNS5WP3K5": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2018,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "STKR2M4EYRB4UCJHJ": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2014,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "ZFNHG966ENLE37XIU": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2020,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "Z87SYUPQBTZKA7N5K": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2022,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "HDG7U7KCWWOHXOLV7": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2013,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "QADIB3K0BHXFJPSRX": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2014,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "ETM0PP2A49U2XIIRH": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2014,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "W5RH18YVPH407N360": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2016,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "HOLJBXD766Q3KHMC7": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2020,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "PKRGLEPOMDLDHEYDX": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2022,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "IFVCIZRX3M2HHGCS5": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2022,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "4XQY08A5462CUIX02": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2013,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "LLH9YN99JPMN0MKJ3": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2011,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "5WO678WNX3TANBBSU": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2017,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "3JEZQVFA520JMWDHZ": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2016,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "3CW30SA6WUPC1M0K9": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2015,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "4MF1E5EFF3SQVN55M": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2014,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "EPC2NUFVAD20CI5O3": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2022,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "8H0ZZ5WKA00WH05RI": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2021,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "NW3Z5HYOC1GX0H3LU": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2023,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "T7DX1B8ZC1UGFGN2L": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2023,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "FJV36XCOUNHF5NUXY": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2012,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "NQH81I5TE5DXSH5RI": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2020,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "SR37RZQJYW3KF4RAB": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2018,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "D4VMG73ETLXH3YFS7": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2018,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "MMF7AJZHIG17Z00D1": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2018,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "EBL43RGGRR86HJX6E": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2010,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "G6TEQUF1W21EEINIV": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2011,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "GX7S2VNTMI1KB5TON": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2010,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "84BVLHQAP80FIURN1": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2015,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "BGSGZS3IRDODZAJ74": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2014,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "53NCA2Y3246OLA55B": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2015,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "1DJ34U0XSWFLL8J5U": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2014,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "WC2YPG0ZZOQRNAILO": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2020,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "OGB5P2JU1JLB9V9V5": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2021,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "V9JO59663AN0TSJ1H": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2019,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "QUB336DZ8GBVCGSR2": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2011,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "PQHSFHMTZC7S990G2": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2015,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "W08R2KTNUJ51WVDWJ": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2022,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "9JU37D73QJO6WAURX": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2021,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "LAHSXP3PF1VSBLXP0": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2023,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "EYO6VYLK68KK1H1LV": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2017,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "JB7U6WT6JD6W58QBK": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2013,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "NYGBPTVGRFD5DX9AA": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2012,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "IQ3YI2O42Z41SKZT5": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2023,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "4OY5ABWNGY20W8SXX": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2017,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "YSA1R7Q1JYF6Z6319": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2023,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "PGDESC52YNRWHHQCK": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2017,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "6Y2812M526Y2B4XLH": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2010,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "VVY2EY7RV1UU9SFMV": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2019,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "YSLCUXZ0ZWN6ZQ54P": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2017,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "BERGOYZ2Y5NAI2GTR": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2023,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "JUJGEPY794D96Q3XO": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2021,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "HRDSTLYG8PCBSDLUO": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2012,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "KGX13XRTYTXENTPMQ": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2017,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "VEV1CL7ZP8UFGQ8Z4": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2011,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "TXY3OB1BNJSDAUVSK": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2017,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "JPPGSHL4HDIWZQ1JD": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2022,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "8UVKSI548SX8UQH0L": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2013,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "JXE705OHG7ZECZCWS": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2010,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "OD9AAFY84O7N60S8G": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2023,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "JMZ5BCYESMHQO1JF8": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2017,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "CJ5LCDMLGJ6RA6BCS": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2022,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "ECV6X1HNGEUVO2GPX": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2021,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "TAGSADJ3C6ROS58P4": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2010,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "6QJIYWLH5QMZX5A2A": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2020,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "KCULBX0IRKY8R29TJ": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2010,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "4B7ZRQGGZ3P9C60F9": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2021,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "S0XSOY8A0MQ9H5MT6": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2018,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "4CSOO6KQD6W92Z25E": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2023,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "9YZ87VMMNE9PEZPKQ": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2021,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "1LKCWAJA4AMZQN6V5": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2021,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "BEJYSKUHKWO2ICWFP": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2011,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "26WN0R5PX26X4I49C": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2022,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "CWKQ1TFD27K9BZP34": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2018,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "W6ASIYN9G5HAWIBG7": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2013,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "0GD1SRX134NHKGSKT": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2010,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "3KAB8GKOCCVE4C1FF": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2014,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "3JRAZ2JQ6YH56HF5C": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2015,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "4NL8KAB51YENUDCW2": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2023,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "IK7XW5BVL82AKMU8W": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2021,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "80O7WVQW3P8SJ2CAO": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2010,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "IQJJ5G86OTP2KDOGA": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2013,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "PRVPDZAF2CJXWED7U": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2021,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "PEZP0BLFD86WK4LRG": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2020,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "5WLIU1QSTFYTQTP24": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2017,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "6UB3OGOY63T92PQWJ": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2020,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "TS7VZ8HYRR35N0IM3": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2020,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "CDTUBW44X4N724DKI": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2021,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "VKJPJ7884JBCND21Q": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2018,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "JHT9GMXNU0WNRAH63": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2020,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "CPD1Q4QLI8GG02J48": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2018,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "OIIJROAV0TE3VAIBL": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2018,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "K8XGODFAIUOAYXYKQ": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2016,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "2O7JVBUOVVZXZSIPK": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2017,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "N35FS4ZI1U3SW0WE3": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2023,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "QWIUZN5VOLE3SQIWX": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2012,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "2Z4ROVP3XQJA8ARR5": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2021,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "8S0E3DW11KFIUQMIG": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2013,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "WT6WR2RAZSL7NFWJV": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2019,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "9J61YRFP5YNNOQJ64": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2011,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "VBQVF68G5Y0W3RT6O": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2011,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "BFUHPKVWHU47T8L7V": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2016,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "73KT139KD8PTVC31C": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2021,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "H7RX13KVLV7H3DZFA": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2022,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "Z4GDE9NMND300HS59": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2013,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "C0CM3OWB45OIY68PX": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2013,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "62MBLALCGM8AC4Q7U": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2015,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "24KL3GM6WWEVHLFTW": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2021,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "VOQ0CJFFNKVFS3GGD": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2016,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "VV5EL9U693O6D52P4": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2013,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "YZZ488O8TBZ5OMBUC": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2010,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "0GV98I89WF9OCY3O5": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2014,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "J5T3V769AV6FIFWEC": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2018,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "UNJIWUK0SF4XZ4X4I": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2011,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "GF1DTVKS41I9GXBCT": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2022,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "EPIHXGDNNZSHSSOZY": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2015,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "A7IQFY8TG41FNCHOU": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2016,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "8B92OZSGTQ3G42SX3": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2020,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "C91CO6RY6JO2E0944": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2017,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "OE3M5YKA1G31N5S52": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2013,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "E0F7P2DJZ1RT0M822": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2022,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "SHTXQ1DZJ5RNYRALM": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2016,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "URU1U64PZQT61KGCH": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2020,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "HQUXHG9IF0G1L7WHX": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2012,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "PBYET1L13A5LF49VN": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2014,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "MIK2OJWZHX9SMKKPV": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2013,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "P5YUHHEHIR6TJW2UB": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2016,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "0GGH6K1AU9IB4JQ7F": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2014,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "2CFUZABNBZPUQSR7V": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2015,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "19EW0PZ3QM8WHA8F8": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2010,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "D4RZ6LWFZO3LQM3PM": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2021,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "EB274KGFJKDRKT6AE": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2021,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "45RYKNUZJ5U9TQJOV": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2013,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "H04BGF8G18C8W25KI": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2018,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "6YF15A21Z61XU35FW": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2017,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "Z21APEX32996AJLP0": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2023,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "M87TB7HFMF09VED7K": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2011,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "71068ON41LX2JTEEY": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2019,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "Q08VHGN4ICWDABHUC": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2020,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "8GDV3AKXN50ZWM4X5": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2020,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "3918K2WDYXB371O2K": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2013,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "F416NY9PPT2VQKZ3T": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2013,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "XZSWMP7J8ETNOZW0S": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2013,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "KQMTLW2W1AIFYO7K3": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2016,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "LC1MKOWJU367S2DA9": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2011,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "PSU80WFQFB8L6L5CR": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2010,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "D37GKGPFO0GWAXE54": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2016,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "MT002NJIABFA6KPIS": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2017,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "H5IDKI7AMNOIW7P3Q": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2018,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "OCF9TGLZRPCLFKWZN": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2018,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "BXWI65S3HNPACCDUG": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2013,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "LU6SWP9YU9XMNK0WS": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2016,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "PSCL3MQ1D303KGDPL": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2010,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "AJY6G2MRGWS9BFMGV": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2015,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "EKDPSHT3NWKAOAE0O": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2017,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "M2MV98ME0Q6YC4LQF": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2015,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "OJ0188ZS0NTMIVW2G": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2015,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "A2OSMN2OHW8QIU42S": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2023,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "LDVY3GA0QMIPNX1MK": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2017,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "2HO77494SWXNK846Z": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2018,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "GCXJGZSPZ3OCU9HDZ": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2014,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "UCNSOULWU2JEQ0L6H": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2019,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "8AJGRKB06YW7TLVM3": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2022,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "REOBXI1EKLE8BSTBU": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2014,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "7Y6SAHX835HAHI898": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2020,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "FU76155ZLHX58DF5X": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2021,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "2UDMAG3NAKT6E6J5K": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2012,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "5UKRHVBQMQNNT643E": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2016,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "DE2XTYLN37NJXFHTX": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2020,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "8ZRZ8OD3584OAEF17": {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2015,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "6C07TF0N65HMR0INT": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2022,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "71K6GSBJFQA0E57NY": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2013,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "LU5HUHQRU196F9I0I": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2023,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "SS3OIGCYPODDNTA5U": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2021,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "C1X6U7QQYEG9OACXG": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2018,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "H906432Z2S7ZSC4A6": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2010,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "MW4IYZSUNCPH1ZJKE": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2022,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "Z13EC8S38P9IAWORW": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2016,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "KO6EMV4UAX7KIKGQ1": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2014,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "1N1RZ0H2XIFWRD51N": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2019,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "BAUU95WGIMP52MLOK": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2022,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "9SQ38WMJSBF874FJ2": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2018,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "94948ZFFV8NESGI8F": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2015,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "2H3RWY3LEUT3RZRT8": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2019,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "GUTUCFXRY7C4DSPCG": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2018,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "SPBM2OQTRV40TN4LF": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2018,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "7HADM43OB5JAAP0VN": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2010,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "RJHYX0VT2F1AUGL9I": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2012,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "2CUCW0998M67430O7": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2014,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "PHH0MLUCAWUZUJG8D": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2023,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "SAHE09ZJCR89S7V15": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2021,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "M08L9DPLJFUZZGO8C": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2023,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "B1RSSQEAFDKQH7W0G": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2011,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "M6PJS6KR9DXO63IFQ": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2023,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "1T41GMSN3H0RXJ2A2": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2022,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "4SQ3262SL4KIOOK1S": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2019,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "XUPG3ETNXZED30TXN": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2017,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "4J2HI7OJDI2BPDVR9": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2011,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "16UQ4G0M3ANNYG328": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2012,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "F4U05J0K2BFQ1EHOB": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2021,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "WBJAV2D246T8GXM6E": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2017,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "WVPXODJQONCTE2UG4": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2019,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "8M7801UA2FZ36W52W": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2017,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "FXBXMJQQCPU0W8UQK": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2019,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "2U79HZH7HSOXGI0W7": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2020,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "NJCZ1H175POUUV4MW": {
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2011,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "1K3KVUSVA8KLRBL0X": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2011,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "BBMJXNWMRDPIVN90Y": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2023,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "0S8YFGT80T3XX6EZI": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2023,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "65X37QATV9HXJTI2H": {
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2019,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "4J6QEU53AXIBCUDIM": {
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "year": 2021,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "0ROWA2SRPCRNISX35": {
+    "brand": "Toyota",
+    "model": "Innova",
+    "year": 2016,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "YYIB46Y4C92AL0X49": {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2017,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "U09PDYV45GWKLU35M": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2010,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "TO5XP8J5OJL2471BX": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2011,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "1KI8R2BR9JQK8K0QM": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2013,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "XNVAY09ULOMUK1N9C": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2019,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "V1AZQLNB2VB4IJMD0": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2016,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "B4QVZP8O5DE959YE1": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2013,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "EL47YRULHMF4A6QNG": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2021,
+    "engine": "1.2L K12",
+    "generation": ""
+  },
+  "1V6K7L6THGXUU6EF1": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2020,
+    "engine": "1.2 Turbo",
+    "generation": ""
+  },
+  "1J21TP4ODMXGGX39F": {
+    "brand": "Tata",
+    "model": "Harrier",
+    "year": 2012,
+    "engine": "1.4 Diesel",
+    "generation": ""
+  },
+  "72H8R2CF8B9RTS4QM": {
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2019,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  },
+  "P4FGGSBRTE2C0DX33": {
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2019,
+    "engine": "1.5 Petrol",
+    "generation": ""
+  },
+  "DFDKW9R5KQOX3MZLZ": {
+    "brand": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2016,
+    "engine": "2.5 Diesel",
+    "generation": ""
+  }
+}
