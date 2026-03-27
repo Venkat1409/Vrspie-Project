@@ -99,6 +99,22 @@ app.post('/api/identify', (req, res) => {
   return res.json({ vehicle: result.vehicle, predicted: !!result.predicted });
 });
 
+// VIN Lookup endpoint for find-parts page
+app.post('/api/vin-lookup', (req, res) => {
+  const { vin } = req.body || {};
+  if (!vin) return res.status(400).json({ error: 'Missing vin' });
+  
+  // First try exact match
+  if (VIN_DB[vin]) {
+    return res.json({ vehicle: VIN_DB[vin], exact: true });
+  }
+  
+  // If no exact match, try fuzzy matching
+  const result = predictVehicleByVin(vin);
+  if (!result.vehicle) return res.json({ vehicle: null, exact: false });
+  return res.json({ vehicle: result.vehicle, exact: false, predicted: !!result.predicted });
+});
+
 app.get('/api/symptoms', (req, res) => {
   res.json(SYMPTOMS);
 });

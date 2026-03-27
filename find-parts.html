@@ -123,11 +123,14 @@
 <!-- Parts Section -->
 <div id="partsSection" class="card" style="display: none;">
   <h2>🔧 Compatible Parts for Your Vehicle</h2>
+  <p id="partsHeaderInfo" style="color: #666; margin-bottom: 15px;">
+    Showing genuine OEM parts compatible with your vehicle
+  </p>
   
   <div class="form-grid" style="margin-bottom: 20px;">
     <div>
       <label style="display: block; font-weight: 600; margin-bottom: 8px; color: #333;">Problem/Symptom</label>
-      <select id="symptomSelect" disabled onchange="loadParts()">
+      <select id="symptomSelect" disabled onchange="loadParts()" style="opacity: 0.6;">
         <option>Select a symptom...</option>
       </select>
     </div>
@@ -161,7 +164,7 @@
       </tr>
     </thead>
     <tbody id="partsTable">
-      <tr><td colspan="5" style="text-align: center; padding: 30px; color: #999;">Select a symptom above to see compatible parts</td></tr>
+      <tr><td colspan="5" style="text-align: center; padding: 30px; color: #999;">Loading parts...</td></tr>
     </tbody>
   </table>
 </div>
